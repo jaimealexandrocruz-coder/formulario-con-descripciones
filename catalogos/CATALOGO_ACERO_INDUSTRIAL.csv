@@ -1,0 +1,83 @@
+﻿Lista,Categoria,Descripcion,Marca/Proveedor,Unidad de Medida,Precio sin IVA (MXN),Precio con IVA (MXN)
+Materiales,Placa y Lamina,Placa Acero A36,General de Acero,Kg,N/D,N/D
+Materiales,Placa y Lamina,Lamina y Placa Antiderrapante,General de Acero,Kg,N/D,N/D
+Materiales,Placa y Lamina,Lamina Negra Rolada en Frio/Caliente,General de Acero,Kg,N/D,N/D
+Materiales,Placa y Lamina,Lamina Galvanizada Lisa,General de Acero,Kg,N/D,N/D
+Materiales,Placa y Lamina,Lamina Galvanizada Canal Tipo R101,General de Acero,Kg,N/D,N/D
+Materiales,Placa y Lamina,Lamina Pintro Canal Tipo R101,General de Acero,Kg,N/D,N/D
+Materiales,Placa y Lamina,Lamina Acrilica Canal Tipo R-101,General de Acero,Pieza,N/D,N/D
+Materiales,Placa y Lamina,Galvateja,General de Acero,Pieza,N/D,N/D
+Materiales,Placa y Lamina,Lamina Lisa Acero Secc. 25,General de Acero,Kg,N/D,N/D
+Materiales,Perfil Estructural,Angulo,General de Acero,Kg / Pieza (tramo),N/D,N/D
+Materiales,Perfil Estructural,Canal Monten,General de Acero,Kg / Pieza,N/D,N/D
+Materiales,Perfil Estructural,HSS,General de Acero,Kg / Pieza,N/D,N/D
+Materiales,Perfil Estructural,Viga IPR,General de Acero,Kg / Pieza,N/D,N/D
+Materiales,Perfil Estructural,Viga IPS,General de Acero,Kg / Pieza,N/D,N/D
+Materiales,Perfil Estructural,Canal U,General de Acero,Kg / Pieza,N/D,N/D
+Materiales,Perfil Estructural,PTR,General de Acero,Kg / Pieza,N/D,N/D
+Materiales,Perfil Estructural,Solera,General de Acero,Kg / Pieza,N/D,N/D
+Materiales,Perfil Estructural,Cuadrado,General de Acero,Kg / Pieza,N/D,N/D
+Materiales,Perfil Estructural,Caramelo,General de Acero,Kg / Pieza,N/D,N/D
+Materiales,Perfil Estructural,Redondo FO,General de Acero,Kg / Pieza,N/D,N/D
+Materiales,Perfil Estructural,Redondo Pulido,General de Acero,Kg / Pieza,N/D,N/D
+Materiales,Perfil Estructural,Tee Fierro,General de Acero,Kg / Pieza,N/D,N/D
+Materiales,Tubo Industrial,Tubo Industrial o Mofle,General de Acero,Pieza (tramo),N/D,N/D
+Materiales,Tubo Industrial,Tubo Mecanico Cedula 30,General de Acero,Pieza (tramo),N/D,N/D
+Materiales,Tubo Industrial,Tubo Mecanico Cedula 40,General de Acero,Pieza (tramo),N/D,N/D
+Materiales,Planos,Placas (Acero),Aceromex,Kg / Tonelada,N/D,N/D
+Materiales,Planos,Lamina Rolada en Caliente,Aceromex,Kg,N/D,N/D
+Materiales,Planos,Lamina Antiderrapante,Aceromex,Kg,N/D,N/D
+Materiales,Planos,Lamina Rolada en Frio,Aceromex,Kg,N/D,N/D
+Materiales,Planos,Lamina Recubierta,Aceromex,Kg,N/D,N/D
+Materiales,Planos,Lamina Translucida,Aceromex,Pieza,N/D,N/D
+Materiales,Planos,Perfiles Recubiertos,Aceromex,Kg / Pieza,N/D,N/D
+Materiales,Largos,Angulos,Aceromex,Kg / Pieza,N/D,N/D
+Materiales,Largos,Soleras,Aceromex,Kg / Pieza,N/D,N/D
+Materiales,Largos,Redondo y Cuadrado,Aceromex,Kg / Pieza,N/D,N/D
+Materiales,Largos,Varilla Corrugada,Aceromex,Kg / Pieza,N/D,N/D
+Materiales,Largos,Canal C.P.S.,Aceromex,Kg / Pieza,N/D,N/D
+Materiales,Largos,Vigas I.P.S.,Aceromex,Kg / Pieza,N/D,N/D
+Materiales,Largos,Vigas I.P.R.,Aceromex,Kg / Pieza,N/D,N/D
+Materiales,Tuberia,Tuberia Estructural e Industrial,Aceromex,Pieza (tramo),N/D,N/D
+Materiales,Tuberia,Perfiles Estructurales,Aceromex,Kg / Pieza,N/D,N/D
+Materiales,Tuberia,Perfiles Tubulares,Aceromex,Pieza (tramo),N/D,N/D
+Materiales,Alambron y Derivados,Alambron,Aceromex,Kg,N/D,N/D
+Materiales,Alambron y Derivados,"Alambres (Puas, Galvanizado, Pulido, Recocido)",Aceromex,Kg,N/D,N/D
+Materiales,Alambron y Derivados,Anillos o Estribos,Aceromex,Pieza,N/D,N/D
+Materiales,Alambron y Derivados,Armadura para Vigueta,Aceromex,Pieza,N/D,N/D
+Materiales,Alambron y Derivados,Clavos y Grapas,Aceromex,Kg,N/D,N/D
+Materiales,Otros,Hoja para Castillo,Aceromex,Pieza,N/D,N/D
+Materiales,Otros,Mallas (Ciclonica y Electrosoldada),Aceromex,Rollo/m2,N/D,N/D
+Materiales,Otros,Semiflecha,Aceromex,Pieza,N/D,N/D
+Materiales,Otros,Varilla Grado 6000,Aceromex,Kg / Pieza,N/D,N/D
+Herramientas,Corte,Cinceles SDS,Urrea/Surtek/Foy,Pieza,N/D,N/D
+Herramientas,Corte,Brocas para concreto,Urrea/Surtek,Pieza,507,588
+Herramientas,Corte,Brocas para madera,Urrea/Surtek,Pieza,153,178
+Herramientas,Corte,Brocas para metal,Urrea,Pieza,1010,1172
+Herramientas,Corte,Brocas para vidrio y azulejo,Urrea/Surtek,Pieza,72,84
+Herramientas,Corte,Buriles,Urrea,Pieza,468,543
+Herramientas,Corte,Berbiquies para madera,Urrea/Surtek,Pieza,419,486
+Herramientas,Desbaste,Cardas de copa,Foy/Urrea/Surtek,Pieza,147,171
+Herramientas,Desbaste,Cardas circulares,Urrea/Surtek/Foy,Pieza,89,103
+Herramientas,Desbaste,Cepillos de alambre,Urrea,Pieza,81,94
+Herramientas,Corte,Cepillos y escobetes para carpintero,Surtek,Pieza,616,715
+Herramientas,Corte,Corta circulos,Urrea/Surtek,Pieza,178,206
+Herramientas,Corte,Cortadores (verticales/anulares HSS),Urrea,Pieza,1410,1636
+Herramientas,Corte,Cortavidrios,Urrea/Surtek,Pieza,113,130
+Herramientas,Corte,Cuchillos,Urrea,Pieza,267,310
+Herramientas,Corte,Cutters,Surtek/Urrea,Pieza,340,394
+Herramientas,Corte,Navajas,Urrea,Pieza,400,464
+Herramientas,Desbaste/Lijado,Discos abrasivos,Urrea/Surtek,Pieza,69,80
+Herramientas,Desbaste/Lijado,Discos laminados,Urrea,Pieza,105,122
+Herramientas,Corte,Discos de diamante,Foy/Urrea/Surtek,Pieza,180,209
+Herramientas,Corte,Discos para sierra circular,Urrea/Surtek,Pieza,362,420
+Herramientas,Corte,Formones,Urrea/Surtek/Foy,Pieza,181,210
+Herramientas,Corte,Fresas tipo woodruff,Urrea,Pieza,960,1114
+Herramientas,Corte,Gurbias,Surtek,Pieza,596,691
+Herramientas,Desbaste/Lijado,Limas,Urrea/Surtek,Pieza,184,213
+Herramientas,Corte,Machuelos,Urrea/Surtek,Pieza,466,541
+Herramientas,Desbaste/Lijado,Piedras para afilar,Surtek,Pieza,76,88
+Herramientas,Desbaste/Lijado,Puntas montadas,Urrea,Pieza,229,266
+Herramientas,Desbaste/Lijado,Ruedas abrasivas,Surtek,Pieza,184,213
+Herramientas,Corte,Seguetas,Urrea/Foy/Surtek,Pieza,218,253
+Herramientas,Corte,Serruchos,Urrea/Surtek/Foy,Pieza,375,435
